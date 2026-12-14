@@ -1,3 +1,4 @@
+**Boolean operators (and/or/not)**
 1.
 val1 = int(input("Enter a value: "))
 val2 = int(input("Enter another value: "))
@@ -29,7 +30,7 @@ if vacation == "Yes":
   else:
     print(f"Day {day}, on vacation → off")
 
-Loops
+**Loops**
 1. 
 n = 0
 while n <= 100:
